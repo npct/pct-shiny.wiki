@@ -9,8 +9,11 @@
 
 1.  **Extending the current region model to LSOAs**
     * We have the same regions but with LSOA resolution
-    * This would mean the server has vastly more data in memory (maybe too much)
-    * There is still the hard edge, a user can only look at one region at a time
+    * Benefits
+        * Very little code change so the UI works (simple)
+    * Problems
+        * This would mean the server has vastly more data in memory (maybe too much)
+        * There is still the hard edge, a user can only look at one region at a time
 1.  **PostGIS and Shiny** 
     * The map features we are using are done using geographical functions that could be done by a database
     * Instead of Leaflet talking to Shiny (R) where the data is, Leaflet could talk Shiny and Shiny could request the data from a database
