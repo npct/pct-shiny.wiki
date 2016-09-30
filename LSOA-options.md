@@ -34,3 +34,4 @@
     * Problems
         * Would have to start from scratch writing all the code in Leaflet, it took many months to get it working in Shiny so would also take many months in Leaflet
         * Displaying the non map tabs would be hard and probably would fall back on Shiny (i.e. the data tables and model output)
+        * We'd need a server to act as a go between and talk to the database, i.e. client pooling.  A database can only handle a set number of requests.  If each client talks straight to the db then we are likely to overload the database http://www.craigkerstiens.com/2014/05/22/on-connection-pooling/ *A rule of thumb I’d use is if you have over 100 connections you want to look at something more robust*
